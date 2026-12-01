@@ -2,7 +2,7 @@ import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
 const videoURL =
-  'https://res.cloudinary.com/dxplpg36m/video/upload/v1765849320/V%C3%ADdeo_Drone_Castelo_Setland_Gerado_emeqwk.mp4';
+  'https://res.cloudinary.com/dxplpg36m/video/upload/v1796164551/Video-Drone-Castelo-Setland-Hero_wgwrta.mp4';
 
 async function home(page: Page) {
   await page.goto('/');

@@ -12,7 +12,7 @@ import futuristic from '../assets/optimized/robo.webp';
 import castle from '../assets/optimized/castelo.webp';
 
 export const HERO_VIDEO_URL =
-  'https://res.cloudinary.com/dxplpg36m/video/upload/v1765849320/V%C3%ADdeo_Drone_Castelo_Setland_Gerado_emeqwk.mp4';
+  'https://res.cloudinary.com/dxplpg36m/video/upload/v1796164551/Video-Drone-Castelo-Setland-Hero_wgwrta.mp4';
 export const CASTLE_IMAGE = castle;
 export const INSTAGRAM_URL = 'https://www.instagram.com/7setland/';
 export const MAP_URL = 'https://www.google.com/maps/search/?api=1&query=Setland+Caldas+Novas+GO';
